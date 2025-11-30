@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.Warakon.study_newcase"
+    namespace = "com.example.study_newcase"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
